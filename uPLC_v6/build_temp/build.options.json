@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "",
+  "compiler.optimization_flags": "",
+  "customBuildProperties": "",
+  "fqbn": "arduino:avr:nano:cpu=atmega328old",
+  "hardwareFolders": "C:\\Users\\torre\\Desktop\\ETI Patagonia\\uPLC\\uPLCv6_Blocks\\tools\\packages\\arduino\\hardware\\avr\\1.8.7,C:\\Users\\torre\\Desktop\\ETI Patagonia\\uPLC\\uPLCv6_Blocks\\tools\\packages\\arduino\\hardware\\avr\\1.8.7",
+  "otherLibrariesFolders": "C:\\Users\\torre\\Documents\\Arduino\\libraries",
+  "sketchLocation": "C:\\Users\\torre\\Desktop\\ETI Patagonia\\uPLC\\uPLCv6_Blocks\\build_temp\\sketch_compile"
+}
