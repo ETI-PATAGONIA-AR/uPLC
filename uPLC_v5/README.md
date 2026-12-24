@@ -10,7 +10,9 @@ Es la misma lógica que usabas en los paneles de relés, pero ahora se convierte
 
 ⬇️ **Descarga** 👉 [uPLC LADDER v5](https://drive.google.com/file/d/1TBeKW7s6FtIwsLWkrcJb-6eLHC2hZNn0/view?usp=sharing)
 
-### Elementos disponibles en Ladder
+---
+
+## Elementos disponibles en esta versión de uPLC Ladder
 
 | Elemento | Descripción |
 |----------|-------------|
@@ -33,7 +35,9 @@ Es la misma lógica que usabas en los paneles de relés, pero ahora se convierte
 | **MB_SLAVE, MB_READ, MB_WRITE** | Comunicación Modbus RS485 |
 | **PID** | Controlador proporcional-integral-derivativo |
 
-### Hardware Compatible (Ladder)
+---
+
+## Hardware Compatible (Ladder)
 
 - 7 Entradas digitales: I1 a I7
 - 5 Salidas digitales: Q1, Q2, Q4, Q5, Q6
