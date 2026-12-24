@@ -2,35 +2,27 @@
 
 **Programá con bloques el mundo real (Arduino) y el mundo de la pantalla (juegos, voz, cámara), todo en una sola aplicación.**
 
-
-
-**\[!\[Ver video: uPLC Blocks v7](https://img.youtube.com/vi/Baprgv4Q7E4/maxresdefault.jpg)](http://www.youtube.com/watch?v=Baprgv4Q7E4\&t)**
-
-**Link directo al video en youtube: https://www.youtube.com/watch?v=Baprgv4Q7E4\&t**
-
-
+[![Ver video: uPLC Blocks v7](https://img.youtube.com/vi/Baprgv4Q7E4/maxresdefault.jpg)](http://www.youtube.com/watch?v=Baprgv4Q7E4&t)
+***Link directo al video en youtube:*** https://www.youtube.com/watch?v=Baprgv4Q7E4&t
 
 > 📌 Aplicación de escritorio para \*\*Windows 10 / 11 (64 bits)\*\*. Portable: no necesita instalar Python ni tener internet para funcionar.
 
-\---
+---
 
-## ⬇️ Descarga
+## ⬇️ Descarga 👉 [uPLC Blocks v7](https://drive.google.com/file/d/1ubgWTDYOkHIUR3WkJ-Dy_M2htcCqTYhQ/view?usp=sharing)
 
-👉 **(PEGAR AQUÍ el enlace de descarga de Google Drive)**
+> El archivo es un ZIP con todo el programa completo y portable (puedes ponerlo en cualquier parte de tu PC y ejecutarlo).
 
-El archivo es un ZIP con todo adentro (la aplicación, Python portable, librerías y unos 50 ejemplos).
+---
 
-\---
+## 🚀 Cómo empezar (2 pasos)
 
-## 🚀 Cómo empezar (3 pasos)
-
-1. **Desbloquear el ZIP** (solo si lo bajaste de internet): clic derecho sobre el ZIP → *Propiedades* → tildar **Desbloquear** → *Aceptar*.
-2. **Descomprimir** en una carpeta simple, por ejemplo `C:\\ETI\_Patagonia` (sin acentos y **no** dentro de Dropbox ni OneDrive, porque pueden bloquear la cámara y el micrófono).
-3. **Preparar la computadora (una sola vez):** doble clic en `INSTALAR\_REQUISITOS.bat`. Si Windows pide permiso de administrador, tocá **Sí**.
+1. **Descomprimir el ZIP** en una carpeta simple, por ejemplo `C:\\ETI\_Patagonia` (sin acentos y **no** dentro de Dropbox ni OneDrive, porque pueden bloquear la cámara y el micrófono).
+2. **Preparar la computadora (una sola vez):** doble clic en `INSTALAR\_REQUISITOS.bat`. Si Windows pide permiso de administrador, tocá **Sí**.
 
 Cuando termine, abrí uPLC con **`uPLCv7.bat`**.
 
-💡 **Recomendación:** hacé clic derecho sobre `uPLCv7.bat` → *Enviar a* → *Escritorio (crear acceso directo)* y usá siempre ese acceso directo. Así no necesitás volver a entrar a la carpeta.
+> 💡 **Recomendación:** hacé clic derecho sobre `uPLCv7.bat` → *Enviar a* → *Escritorio (crear acceso directo)* y usá siempre ese acceso directo. Así no necesitás volver a entrar a la carpeta.
 
 ### Si Windows muestra "Windows protegió su PC"
 
@@ -38,9 +30,9 @@ Tocá **Más información** → **Ejecutar de todas formas**. Aparece porque uPL
 
 ### Si algo no anda
 
-Abrí **`uPLCv7\_debug.bat`**: muestra una ventana negra con los mensajes de error. Sacale una foto o copiá el texto y mandalo a soporte.
+Abrí **`uPLCv7\_debug.bat`**: muestra una ventana negra con los mensajes de error. Sacale una foto o copiá el texto y mandalo a soporte ( prof.martintorres@educ.ar ).
 
-\---
+---
 
 ## 🧩 Qué es uPLC Blocks v7
 
@@ -57,7 +49,7 @@ Cada solapa tiene sus propios bloques y **no se mezclan**: lo que armás en ARDU
 
 Es la pantalla donde "pasa" la miniAPP: sprites, fondos, juegos, paneles de control, pantallas de texto. Se abre desde el editor con **Ver lienzo** y el botón **Ejecutar en lienzo** corre el programa.
 
-\---
+---
 
 ## 🔌 Extensiones
 
@@ -73,7 +65,7 @@ Las extensiones agregan bloques nuevos. Se activan o se apagan desde la pestaña
 |🕹️ **Joystick Arduino**|Usa un joystick conectado al Arduino dentro de los juegos|
 |📹 **ESP32-CAM**|Imagen de una cámara ESP32-CAM como fuente de video *(en pruebas)*|
 
-\---
+---
 
 ## 📚 Ejemplos incluidos
 
@@ -86,7 +78,7 @@ Desde el editor, botón **Abrir…** y elegís una carpeta de `ejemplos`. Los no
 * **`ARDU\_APP\_…`** proyectos que combinan la miniAPP y el Arduino (por ejemplo, luces controladas con voz y pulsadores).
 * **`ARDU\_RC\_1\_flechas\_bluetooth`** primer proyecto de **auto RC**: se maneja con las flechas del lienzo por Bluetooth *(en pruebas)*.
 
-\---
+---
 
 ## 🧰 Qué necesitás
 
@@ -96,7 +88,7 @@ Desde el editor, botón **Abrir…** y elegís una carpeta de `ejemplos`. Los no
 * Opcional: webcam, micrófono, módulo Bluetooth HC-05.
 * El **Arduino IDE** para cargar en la placa los sketch que genera uPLC (botón **Generar .ino**).
 
-\---
+---
 
 ## 🗂️ Qué hay dentro de la carpeta
 
@@ -112,13 +104,13 @@ uPLCv7\_Blocks/
   main.py, core/, gui/, lienzo/, uplc/, vision/   código de la aplicación
 ```
 
-\---
+---
 
 ## 🛠️ Para quienes quieren modificar uPLC
 
-El código está abierto (licencia MIT). Cada extensión es una carpeta dentro de `extensiones/` con un `extension.json` (qué sensores, comandos y bloques ofrece) y un `api.py` (lo que hace). Después de cambiar algo dentro de `gui/`, ejecutá `regenerar\_editor.bat` para rearmar el editor.
+Cada extensión es una carpeta dentro de `extensiones/` con un `extension.json` (qué sensores, comandos y bloques ofrece) y un `api.py` (lo que hace). Después de cambiar algo dentro de `gui/`, ejecutá `regenerar\_editor.bat` para rearmar el editor.
 
-\---
+---
 
 ## 🤝 Un proyecto para compartir
 
