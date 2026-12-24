@@ -1,10 +1,12 @@
-# uPLCv6 Blocks 🎮
-
-## Programando Arduino con Bloques 
+# uPLCv6 Blocks 🎮 - Programando Arduino con Bloques -
 
 <img width="1366" height="768" alt="uplc_v6_Bloques" src="https://github.com/user-attachments/assets/a8c417ce-14e6-4b73-891d-5cbf71faf683" />
 
-https://github.com/user-attachments/assets/5e1c871c-59c6-4b07-917a-9a745d52c4ea
+## Video de esta version:
+
+[![Ver video: uPLC Blocks v6](https://img.youtube.com/vi/N7N2FZKEy5g/hqdefault.jpg)](https://www.youtube.com/watch?v=LDoTzRIjKo0)
+
+[![Link directo al video en youtube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=N7N2FZKEy5g)
 
 ⬇️ **Descarga** 👉 [⬇️ Descargar uPLC Blocks v6](https://drive.google.com/file/d/1L7KX8C5jLr_ADxC772A-ArZjGtYRc2wu/view?usp=sharing)
 
@@ -20,6 +22,8 @@ Los bloques no son una simplificación child's play. Son una traducción visual 
 - Una memoria M se convierte en "memoria M0"
 
 Pero además, los bloques permiten ir mucho más allá de la lógica cableada tradicional. Un niño puede hacer un piano, un juego, un termómetro con caras. Un adulto puede conectar un sensor de distancia, un motor, una lógica de bombas con sensores de niveles en tanque y cisterna para un edificio, ver estados de sensores en un display LCD. **Ambos hablan el mismo idioma: el bloque.**
+
+https://github.com/user-attachments/assets/5e1c871c-59c6-4b07-917a-9a745d52c4ea
 
 ---
 
