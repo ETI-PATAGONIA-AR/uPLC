@@ -78,6 +78,10 @@ Con la aparición de nuevos instrumentos y procesadores electrónicos, esas inme
 [![Ver video: uPLC](https://img.youtube.com/vi/49mqdL1b_lU/hqdefault.jpg)](https://www.youtube.com/watch?v=49mqdL1b_lU)
 [![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=49mqdL1b_lU)
 
+## Video de "Como funciona mi programa? (uPLCv6 Blocks)
+
+[![Ver video: uPLC](https://img.youtube.com/vi/yl1cWZaNmpY/hqdefault.jpg)](https://www.youtube.com/watch?v=yl1cWZaNmpY)
+[![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=yl1cWZaNmpY)
 
 ## Video de uPLCv6 Blocks creando "Juegos"
 
