@@ -30,6 +30,8 @@ Para cotizaciones, demos institucionales, propuestas de adquisición o requerimi
 
 ---
 
+# Introducción
+
 El campo de la automatización y control por instrumental, es un campo muy amplio y si bien, hasta hoy en día siguen
 evolucionando con las nuevas innovaciones tecnológicas, los principios del control, son siempre los mismos. Los avances en
 la tecnología software, nos han demostrado más de una vez, que los intérpretes de lenguaje son una estrategia para poder
@@ -41,7 +43,6 @@ Lógica de Contactos (Ladder) y convertirlos automáticamente en código ejecuta
 Esta versión optimiza el flujo de trabajo al automatizar la gestión de archivos y mejorar la precisión de las instrucciones analógicas,
 permitiendo que un diseño visual se transforme en un proyecto de firmware completo en segundos.
 
-## Introducción
 Como ya mencioné en reiteradas ocasiones, el campo de la automatización y control, es un campo muy amplio al igual que el campo de la instrumentación. Este sistema de control de procesos, no tuvo su origen cuando aparecieron en el mercado los PLC. En si, no voy a
 emplazarme hasta aquellas épocas para contarles con detalles cual fue su evolución, pero tratare de esforzarme y ser breve para crearles una noción básica. 
 Esta es una ciencia que hace su aparición mucho antes de que el hombre descubriera la electricidad; si bien era bastante precaria, el ingenio del hombre, lo llevo a conocer y estudiar otras ciencias para aprender a emplearlas en sus automatismos (leyes de la física tales
