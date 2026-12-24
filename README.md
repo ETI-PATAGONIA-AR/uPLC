@@ -1,13 +1,34 @@
 # uPLC - Conversor Ladder a Arduino / Bloques a Arduino
-
-<img width="935" height="391" alt="e_book_uPLC" src="https://github.com/user-attachments/assets/b2f5c9c5-4906-4d7f-973d-3da76ca0347b" />
-
 [![Python](https://img.shields.io/badge/Python-3.10+-blue)](https://python.org)
-[![License](https://img.shields.io/badge/Licencia-MIT-green)](#licencia)
-[![Demo version LADDER en YouTube en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=C1CCBDz9oY0)
-[![Demo version Blocks en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=49mqdL1b_lU)
-[![Demo juegos con la version Blocks en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=15fIcUH5IJs)
-[![Demo como implementar SubProgramas (Funciones) con la version Blocks en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=N7N2FZKEy5g)
+
+<img width="2851" height="976" alt="uPLC" src="https://github.com/user-attachments/assets/f7178b6f-e769-4e0a-9811-61ec0d319e87" />
+
+> Entorno de programación visual y control orientado a automatización, docencia técnica y prototipado con microcontroladores. El repositorio agrupa las distintas líneas de evolución del proyecto para que técnicos, docentes ,estudiantes y autodidactas elijan la versión según el enfoque de trabajo o el hardware disponible.
+
+## Estructura del repositorio
+
+| Carpeta | Enfoque principal | Alcance conocido en este hilo |
+|---|---|---|
+| `uPLC Blocks v7` | Programación por bloques + ecosistema ampliado | Línea más reciente de la familia uPLC (completar enlaces, releases y notas de esta carpeta). |
+| `uPLC_v6` | Continuidad de la línea visual/Ladder | Rama intermedia entre v5 y v7 (completar cambios específicos y capturas de esta carpeta). |
+| `uPLC_v5PRO2` | Ladder avanzado + Dashboard/SCADA | Incluye supervisión visual *drag-and-drop*, compilación/carga directa, entradas de interrupción (`NA_I1` / `NC_I1`), `SERVO`, `Motor PAP`, `PID`, `RS232` + `RS485 Modbus` y LCD `20x4 I2C` (`I/O` y `Custom`). |
+| `uPLC_v5` | Modo Ladder clásico | Lógica de contactos/bobinas con conversión a Arduino, mapa de E/S documentado (`I1–I7`, `Q1–Q6`, `A0/A1`, LCD `20x4 I2C` en `0x27`) y Modbus RTU. |
+
+---
+> ## Licenciamiento, DEMO gratuita y adquisición exclusiva para entidades educativas y afines
+
+Todas las versiones base de **uPLC** publicadas en este repositorio son de **descarga 100 % gratuita** para uso educativo, estudio y experimentación en el taller. A su vez, funcionan como **DEMO** para evaluar el potencial, la arquitectura y la experiencia de uso de la plataforma en entornos reales.
+
+Para escuelas técnicas, universidades, centros de capacitación, empresas u organizaciones que necesiten mayor escala o quieran apropiarse de la tecnología, existen dos modalidades comerciales: **uPLC PRO institucional** y **adquisición con exclusividad (cesión total de derechos)**.
+
+### ¿Qué incluyen las opciones PRO y exclusiva?
+- **Despliegue multiplataforma (PC y Web):** herramientas y entornos preparados para ejecutarse tanto de forma local en equipos de escritorio como integrados en plataformas web institucionales.
+- **Desarrollo a medida y funcionalidades a pedido:** diseño personalizado de placas, interfaces, identidad visual, bloques, protocolos, integraciones y flujos específicos según el plan de estudios, banco de pruebas o requerimiento técnico.
+- **Cesión integral del producto *(opción exclusiva)*:** transferencia total de derechos de uso, modificación, distribución y explotación bajo marca propia.
+
+Para cotizaciones, demos institucionales, propuestas de adquisición o requerimientos a medida: **ETI Patagonia** — `prof.martintorres@educ.ar`.
+
+---
 
 El campo de la automatización y control por instrumental, es un campo muy amplio y si bien, hasta hoy en día siguen
 evolucionando con las nuevas innovaciones tecnológicas, los principios del control, son siempre los mismos. Los avances en
@@ -30,9 +51,54 @@ Los 1eros PLC, eran sencillamente eso, inmensos tableros llenos de relay y cable
 quería reformar su lógica de funcionamiento, había que arrancar prácticamente desde cero. A este tipo de sistemas, se los denomina: “Automatización con lógicas de contactos”.
 Con la aparición de nuevos instrumentos y procesadores electrónicos, esas inmensas estructuras de relay, se fueron achicando y simplificando, hasta llegar a lo que hoy en día conocemos como: “Controladores Lógicos Programables”
 
+---
+
+# Videos de uPLC
+
+## Video de la primera versión de uPLCv5 LADDER
+
+[![Ver video: uPLC](https://img.youtube.com/vi/C1CCBDz9oY0/hqdefault.jpg)](https://www.youtube.com/watch?v=C1CCBDz9oY0)
+[![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=C1CCBDz9oY0)
+
+## Video de la primera versión de uPLCv5 PRO2 (LADDER):
+
+[![Ver video: uPLC LADDER v5PRO2](https://img.youtube.com/vi/LDoTzRIjKo0/hqdefault.jpg)](https://www.youtube.com/watch?v=LDoTzRIjKo0)
+
+[![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=LDoTzRIjKo0)
+
+## uPLCv5 PRO2 VideoConferencia WhatsappVideo:
+
+[![Ver video: uPLC LADDER v5PRO2](https://img.youtube.com/vi/Q_LXs3Se8us/hqdefault.jpg)](https://www.youtube.com/watch?v=Q_LXs3Se8us)
+
+[![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=Q_LXs3Se8us)
+
+## Video de la primera versión de uPLCv6 Blocks
+
+[![Ver video: uPLC](https://img.youtube.com/vi/49mqdL1b_lU/hqdefault.jpg)](https://www.youtube.com/watch?v=49mqdL1b_lU)
+[![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=49mqdL1b_lU)
+
+
+## Video de uPLCv6 Blocks creando "Juegos"
+
+[![Ver video: uPLC](https://img.youtube.com/vi/15fIcUH5IJs/hqdefault.jpg)](https://www.youtube.com/watch?v=15fIcUH5IJs)
+[![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=15fIcUH5IJs)
+
+## Video de la segunda version de uPLCv6 Blocks
+[![Ver video: uPLC](https://img.youtube.com/vi/N7N2FZKEy5g/hqdefault.jpg)](https://www.youtube.com/watch?v=N7N2FZKEy5g)
+[![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=N7N2FZKEy5g)
+
+## Video de la ultima version de uPLCv7 Blocks
+
+[![Ver video: uPLC Blocks v7](https://img.youtube.com/vi/Baprgv4Q7E4/hqdefault.jpg)](http://www.youtube.com/watch?v=Baprgv4Q7E4&t)
+[![ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=Baprgv4Q7E4&t)
+
+---
+
 ## Por qué Arduino:
 La selección de Arduino como núcleo de uPLC responde a una visión estratégica: convertir la complejidad industrial en accesibilidad universal. A diferencia de entornos cerrados o más complejos como CCS, PBP o ASM, Arduino ha derribado las barreras de entrada al
 mundo de los microcontroladores.
+
+---
 
 ## Elegimos esta plataforma por tres pilares clave:
 - Escalabilidad y Costos: Hardware accesible que permite prototipar a bajo costo y escalar a soluciones industriales competitivas.
@@ -41,135 +107,10 @@ mundo de los microcontroladores.
 
 Mi más sincero agradecimiento a Massimo Banzi, David Cuartielles, Tom Igoe, Gianluca Martino y David Mellis. Su visión no solo creó una placa, sino un lenguaje universal que hoy nos permite llevarte este interprete para la programación de un control lógico programable (PLC) a tu aula y cada escritorio mediante uPLC.
 
-## El puente entre dos mundos
-
-Había una vez un electricista que toda su vida diseñó circuitos con relés, contactores y temporizadores mecánicos. Escuchaba el zumbido característico de las bobinas zumbando por suciedad, el tableteo cuando algo se pegaba, y sabía detectar el cable recalentado por el color del aislante e incluso, sus tester naturales (sus manos y olfato)... Esa era la vieja escuela; Montaba tableros con lógica cableada, probaba con multímetro y pinza amperométrica, y dormía tranquilo sabiendo que sus automatismos funcionaban sin bugs/errores, ni actualizaciones. Hoy, a sus 60 años, ve el mundo cambiar: los PLCs ahora se programan en ladder, pero también en bloques, en código... y él se quedó en el medio, sin puente hacia el otro lado.
-
-Había una vez un nene de 10 años que jamás vio un relé, jamás olió un motor sobrecalentado o escucho el tableteo de un contactor, pero sí sabe desbloquear un celular antes que su abuelo. Juega, crea, comparte. Pero cuando quiere hacer un proyecto real -encender una luz, sensar la temperatura, mover un motor- el salto parece imposible: tiene que aprender programación, sintaxis, compilación... un mundo abstracto que no le conecta con lo tangible.
-
-<img width="2851" height="976" alt="uPLC" src="https://github.com/user-attachments/assets/f7178b6f-e769-4e0a-9811-61ec0d319e87" />
-
-**uPLCv6 Blocks & uPLCv5 Ladder** es ese puente.
-
-No es solo un editor de bloques. Es una herramienta que busca acortar la brecha tecnológica entre quienes aprendieron con lógica de contactos y quienes nacieron con pantallas táctiles. Es un espacio donde un veterano de la industria puede entender a su nieto, y donde un niño puede mostrarle a su abuelo que "programar" no es tan distinto de "conectar cables".
-
 ---
 
-## Tress modos, un mismo objetivo
+## 🆕 Curso Manual de uPLC v5 (LADDER):
 
-| Modo | Para quién es | Cómo se programa |
-|------|---------------|------------------|
-| **🎮 BLOCKSv6** | Niños, principiantes, adultos sin experiencia previa | Arrastrás y encastrás bloques visuales |
-| **⚡ LADDERv5.3** | Principiantes, Adultos sin experiencia previa, Técnicos, electricistas, veteranos de la industria | Dibujás contactos y bobinas como en un PLC |
-| **⚡LADDERvPRO** | Técnicos, electricistas, veteranos de la industria | Dibujás contactos y bobinas como en un PLC |
-
-Ambos generan código Arduino (.ino) listo para cargar en tu placa.
-
-## 🧩 Comparativa de Versiones uPLC
-
-| ⚙️ Característica          | 🟢 uPLC v5.3                     | 🟡 uPLC BLOCKS                         | 🔴 uPLC PRO                      |
-|--------------------------|----------------------------------|---------------------------------------|----------------------------------|
-| 🧠 Enfoque               | 🔧 PLC clásico (Ladder)          | 🧩 Programación visual por bloques     | 🚀 PLC avanzado                  |
-| 🔌 Entradas digitales    | 🟢 7 DIG                         | 🟠 Bloques de entradas                | 🟢 6 DIG + ⚡ INT                |
-| 📊 Entradas analógicas   | 🟢 2 ADC                         | 🟠 Bloques ADC                        | 🟢 2 ADC                         |
-| ⚡ Salidas digitales     | 🟢 7 DIG                         | ⬛ Bloques de salida                  | 🟢 7 DIG                         |
-| 🎛️ Salidas multifunción | 🟡 1 canal                       | ⚙️ Bloques de actuadores             | 🔴 4 canales                     |
-| ⏱️ Temporizadores       | ⏱ TON / TOF / DELAY              | ⏱ Categoría Tiempo                   | ⏱ TON / TOF / DELAY              |
-| 🔢 Contadores           | 🔢 CTU / CTD / CTR               | 🔢 Categoría Contadores              | 🔢 CTU / CTD / CTR               |
-| 🔷 Lógica / Control     | 🔷 AND / OR / NOT + CMP          | 🔷 Control + 🟩 Lógica               | 🔷 AND / OR / NOT + CMP          |
-| 🧮 Matemáticas          | 🧮 Aritmética + MAP + PID        | 🟣 Categoría Matemática              | 🧮 Aritmética + MAP + PID        |
-| 🔴 Variables            | 🔴 V / M / C / MB                | 🔴 Categoría Variables               | 🔴 V / M / C / MB                |
-| 📡 Comunicación         | 📡 RS485 Modbus                  | 📻 Radio / Serial                    | 📡 RS232 + RS485 Modbus         |
-| 🖥️ Pantalla LCD        | 🔵 LCD 20x4 I2C                  | 🔵 Bloques LCD                       | 🔵 LCD 20x4 I2C                  |
-| ⚙️ Motores              | ⚙️ SERVO / PAP                  | ⚙️ Categoría Motores                 | ⚙️ SERVO / PAP                  |
-| 📡 Sensores             | 📡 ADC + DIG                    | 📡 Categoría Sensores                | 📡 ADC + DIG                    |
-
-### 🧠 Lectura rápida
-
-- 🟢 **uPLC v5.3** → Base sólida tipo PLC tradicional  
-- 🟡 **uPLC BLOCKS** → Ideal para enseñanza y prototipado visual  
-- 🔴 **uPLC PRO** → Máxima capacidad y control avanzado  
-
-## 🟢 uPLC v5.3
-**PLC clásico compacto**
-
-- 🔌 Entradas: C_NO - C_NC - ADC  
-- ⚡ Salidas: COIL_NA - COIL_NC - COIL_RM - PWM  
-- 🎛️ Control de actuadores: SERVO - Motor PAP - PID  
-- ⏱️ Temporizadores: TON - TOF - DELAY  
-- 🔢 Contadores: CTU - CTD - CTR  
-- 🔷 Comparadores: CMP_GT - CMP_LT - CMP_EQ  
-- 🧠 Lógica: AND - OR - NOT  
-- 🧮 Matemáticas: ADD - SUB - MUL - DIV - MAP - PID  
-- 🔴 Variables: V0/9 - M0/9 - C0/9 - MB0/9  
-- 📡 Comunicación: RS485 Modbus  
-- 🖥️ LCD: 20x4 I2C  
-
-📌 Hardware:
-- 1 salida multifunción: PWM - SERVO - Motor PAP - DIG
-- 7 salidas digitales  
-- 2 entradas ADC  
-- 7 entradas digitales  
-- 1 puerto RS485
-- LCD: Modo I/O - Modo Custom
-
----
-
-## 🟡 uPLC BLOCKS
-**Enfoque educativo y visual 🧩**
-
-Categorías disponibles:
-
-- 🟡 Inicio  
-- 🔧 Funciones  
-- 🔷 Control  
-- 🟩 Lógica  
-- 🔴 Variables  
-- 🟣 Matemática  
-- 🟠 Entradas  
-- ⬛ Salidas  
-- ⏱ Tiempo  
-- 🔢 Contadores  
-- 🔵 Pantalla LCD  
-- 🎵 Sonido  
-- ⚙️ Motores  
-- 📡 Sensores  
-- 📻 Radio / Serial  
-- 🎮 Juego  
-- 📌 Pines  
-
----
-
-## 🔴 uPLC PRO
-**Versión avanzada y expandida 🚀**
-
-- 🔌 Entradas: C_NO - C_NC - ADC  
-- ⚡ Entradas avanzadas: Interrupción (NA_I1 / NC_I1)  
-- ⚡ Salidas: COIL_NA - COIL_NC - COIL_RM - PWM  
-- 🎛️ Actuadores: SERVO - Motor PAP - PID  
-- ⏱️ Temporizadores: TON - TOF - DELAY  
-- 🔢 Contadores: CTU - CTD - CTR  
-- 🔷 Comparadores: CMP_GT - CMP_LT - CMP_EQ  
-- 🧠 Lógica: AND - OR - NOT  
-- 🧮 Matemáticas: ADD - SUB - MUL - DIV - MAP - PID  
-- 🔴 Variables: V0/9 - M0/9 - C0/9 - MB0/9  
-- 📡 Comunicación: RS232 + RS485 Modbus  
-- 🖥️ LCD: 20x4 I2C  
-
-📌 Hardware:
-- 4 salidas multifunción: PWM - SERVO - Motor PAP - DIG
-- 7 salidas digitales  
-- 2 entradas ADC  
-- 6 entradas digitales  
-- 1 entrada con interrupción  
-- RS232 + RS485
-- LCD: Modo I/O - Modo Custom
-
----
-
-## 🆕 Novedades en la version LADDER v5.3:
-
-## Curso Manual de uPLC
 1. ✅ el nuevo manual que adjunto, inicia con un breve curso de programación ladder, y con ejemplos prácticos les enseño a usar cada modulo de función de uPLC.
 
 <img width="303" height="429" alt="eBook_1" src="https://github.com/user-attachments/assets/08143343-571c-4278-baed-fc7b7bb8dfd4" />
@@ -179,9 +120,8 @@ Categorías disponibles:
 
 ---
 
-## 🆕 Novedades en la version Blocks v6:
+## 🆕 Curso Manual de uPLC Blocks v6:
 
-## Curso Manual de uPLC
 1. ✅ el nuevo manual que adjunto, inicia con un breve curso de programación blocks, y con ejemplos prácticos les enseño a usar cada modulo de función de uPLC.
 
 <img width="305" height="431" alt="Block_1" src="https://github.com/user-attachments/assets/163d8f28-3eb7-4c0b-9e9c-27402a795d52" />
@@ -191,17 +131,22 @@ Categorías disponibles:
 
 ---
 
-### PROXIMA ACTUALIZACION DE uPLCvPRO
-1. ✅ Soporte para multiples SERVOS, Motores PAP, PWM
-2. ✅ Soporte para multiples formatos display LCD
-3. ✅ Nuevos Bloques de Funcion (LCD I/O - LCD Custom - Delay - Interrupciones)
-4. ✅ Comunicacion RS232 - RS485 Modbus
-5. ✅ Optimizacion de recursos de Hardware, generacion de SKETCH, y Funciones no bloqueantes
+## 🆕 Curso Manual de uPLC Blocks v7:
 
-## Soporte Técnico
-
-ETI Patagonia - prof.martintorres@educ.ar
+1. ⏳ Proximamente, adjuntaremos los manuales de uPLCv7 Blocks para saber como incorporar las mini APPs con tu Arduino, y el manual para los que quieran crear sus propias extensiones y darle mas vida a uPLC.
 
 ---
-### Desarrollado por:
-prof.martintorres@educ.ar
+
+## Un proyecto para compartir
+
+Nacido en **ETI Patagonia** junto con otras iniciativas educativas, el repositorio busca bajar la barrera de entrada entre el taller, el aula y los microcontroladores, manteniendo un lenguaje reconocible para quien ya opera equipos.
+
+**La meta no es que todos sean programadores. La meta es que nadie se quede afuera.**
+
+---
+
+## Contacto
+
+**ETI Patagonia** — `prof.martintorres@educ.ar`
+
+<img width="935" height="391" alt="e_book_uPLC" src="https://github.com/user-attachments/assets/b2f5c9c5-4906-4d7f-973d-3da76ca0347b" />
