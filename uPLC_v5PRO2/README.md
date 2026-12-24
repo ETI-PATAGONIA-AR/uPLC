@@ -16,7 +16,7 @@
 
 ---
 
-⬇️ **Descarga** 👉 [⬇️ Descargar uPLC LADDER v5PRO2](https://drive.google.com/file/d/1vaHHAvSLVClM6QJzUR3TL7sgyPg4oxuL/view?usp=sharing)
+⬇️ **Descargar** 👉 [⬇️ uPLC LADDER v5PRO2](https://drive.google.com/file/d/1vaHHAvSLVClM6QJzUR3TL7sgyPg4oxuL/view?usp=sharing)
 
 ---
 
