@@ -8,7 +8,7 @@ Si venís del mundo de los PLCs, del Autómata programable o de los tableros con
 
 Es la misma lógica que usabas en los paneles de relés, pero ahora se convierte automáticamente en código Arduino. Y lo mejor: si ya sabés ladder, no tenés que aprender nada nuevo para empezar a programar microcontroladores.
 
-⬇️ **Descarga** 👉 [⬇️ Descargar uPLC LADDER v5](https://drive.google.com/file/d/1TBeKW7s6FtIwsLWkrcJb-6eLHC2hZNn0/view?usp=sharing)
+⬇️ **Descarga** 👉 [uPLC LADDER v5](https://drive.google.com/file/d/1TBeKW7s6FtIwsLWkrcJb-6eLHC2hZNn0/view?usp=sharing)
 
 ### Elementos disponibles en Ladder
 
