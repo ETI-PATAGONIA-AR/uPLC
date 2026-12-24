@@ -3,7 +3,7 @@
 **Programá con bloques el mundo real (Arduino) y el mundo de la pantalla (juegos, voz, cámara), todo en una sola aplicación.**
 
 [![Ver video: uPLC Blocks v7](https://img.youtube.com/vi/Baprgv4Q7E4/maxresdefault.jpg)](http://www.youtube.com/watch?v=Baprgv4Q7E4&t)
-***Link directo al video en youtube:*** https://www.youtube.com/watch?v=Baprgv4Q7E4&t
+[![ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=Baprgv4Q7E4&t)
 
 > 📌 Aplicación de escritorio para \*\*Windows 10 / 11 (64 bits)\*\*. Portable: no necesita instalar Python ni tener internet para funcionar.
 
