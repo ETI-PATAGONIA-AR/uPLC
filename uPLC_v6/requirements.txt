@@ -1,4 +1,0 @@
-PyQt5>=5.15
-PyQtWebEngine>=5.15
-Pillow>=10.0
-pyserial>=3.5
