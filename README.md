@@ -154,4 +154,8 @@ Nacido en **ETI Patagonia** junto con otras iniciativas educativas, el repositor
 
 **ETI Patagonia** — `prof.martintorres@educ.ar`
 
+<img width="1344" height="756" alt="000" src="https://github.com/user-attachments/assets/eba1cf69-8b57-464d-b4dd-c516d7ebbf31" />
+
+***entra en las carpetas de cada version y descargalos gratuitamente***
+
 <img width="935" height="391" alt="e_book_uPLC" src="https://github.com/user-attachments/assets/b2f5c9c5-4906-4d7f-973d-3da76ca0347b" />
