@@ -55,6 +55,12 @@ Versión avanzada y expandida de **uPLC**, pensada para quienes ya trabajan con 
 - Variables / registros declarados: `V0/9`, `M0/9`, `C0/9`, `MB0/9`
 - Display LCD `20x4 I2C` con modos `I/O` y `Custom`
 
+<img width="656" height="619" alt="570546956-cdef1875-237e-40d4-a2ae-8b6ee202cb1a" src="https://github.com/user-attachments/assets/20230713-1206-4928-9e39-c3b8f88e3f56" />
+
+<img width="809" height="689" alt="570547061-c38c6cb8-3e8a-41b8-955d-9b668b87bc50" src="https://github.com/user-attachments/assets/e841c94b-3249-42a2-8475-3b8af1603f18" />
+
+<img width="684" height="654" alt="570547123-1df96635-5805-4548-b157-f8a4c84b3d90" src="https://github.com/user-attachments/assets/a81bd126-846e-4f80-b8ae-d40068cd59f1" />
+
 ---
 
 ### Novedades clave en uPLC v5 PRO2
