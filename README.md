@@ -69,7 +69,6 @@ Con la aparición de nuevos instrumentos y procesadores electrónicos, esas inme
 ## uPLCv5 PRO2 VideoConferencia WhatsappVideo:
 
 [![Ver video: uPLC LADDER v5PRO2](https://img.youtube.com/vi/Q_LXs3Se8us/hqdefault.jpg)](https://www.youtube.com/watch?v=Q_LXs3Se8us)
-
 [![Ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=Q_LXs3Se8us)
 
 ## Video de la primera versión de uPLCv6 Blocks
