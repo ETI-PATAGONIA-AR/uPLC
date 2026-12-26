@@ -99,6 +99,26 @@ Con la aparición de nuevos instrumentos y procesadores electrónicos, esas inme
 
 ---
 
+## Instalacion:
+
+- Descarga el ultimo instalador actualizado 👉 [Instalador](https://github.com/ETI-PATAGONIA-AR/uPLC/tree/main/INSTALADOR)
+- Descarga 👉 [uPLCv5 LADDER](https://github.com/ETI-PATAGONIA-AR/uPLC/tree/main/uPLC_v5)
+- Descarga 👉 [uPLCv5 PRO2 LADDER](https://github.com/ETI-PATAGONIA-AR/uPLC/tree/main/uPLC_v5PRO2)
+- Descarga 👉 [uPLCv6 BLOCKS](https://github.com/ETI-PATAGONIA-AR/uPLC/tree/main/uPLC_v6)
+- Descarga 👉 [uPLCv7 BLOCKS](https://github.com/ETI-PATAGONIA-AR/uPLC/tree/main/uPLC%20Blocks%20v7)
+
+> ***NOTA:*** *Solo las versiones uPLCv5/v5PRO2 y v6 requieren de ejecutar primero el instalador universal antes de ejecutar las aplicaciones; La version v7 ya viene con todo instalado internamente y portable*
+
+## Videos instalacion paso a paso: 
+
+[![Ver video: uPLC Blocks v7](https://img.youtube.com/vi/SgLuKywte3E/maxresdefault.jpg)](https://www.youtube.com/watch?v=SgLuKywte3E)
+[![ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=SgLuKywte3E)
+
+[![Ver video: uPLC Blocks v7](https://img.youtube.com/vi/SyF9M_ifWmI/maxresdefault.jpg)](https://www.youtube.com/watch?v=SyF9M_ifWmI)
+[![ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=SyF9M_ifWmI)
+
+---
+
 ## Por qué Arduino:
 La selección de Arduino como núcleo de uPLC responde a una visión estratégica: convertir la complejidad industrial en accesibilidad universal. A diferencia de entornos cerrados o más complejos como CCS, PBP o ASM, Arduino ha derribado las barreras de entrada al
 mundo de los microcontroladores.
