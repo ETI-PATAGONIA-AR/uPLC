@@ -8,8 +8,6 @@ Para no tener errores, seguí estos pasos para instalar y ejecutar uPLC correcta
 2. ✅ Descarga el ZIP ("INSTALADOR.zip") y descoprimir en cualquier carpeta. Se recomienda evitar rutas con espacios o caracteres especiales.
 3. ✅ Click en el archivo BAT ("INSTALAR.bat") e iniciara la instalacion automaticamente. El proceso puede tardar unos minutos.
 No cierres la ventana hasta que aparezca el mensaje de finalización...
-
-[![Ver video en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://youtu.be/_Y_dr0yUsLM)
    
 <img width="1115" height="628" alt="Paso3_a" src="https://github.com/user-attachments/assets/ffde6428-b53c-4e19-972d-c791c96d4e1e" />
 
@@ -35,6 +33,21 @@ a medida que va avanzando el instalador y termina cada fase, vamos presionando c
 - El instalador se cierra solo: ejecutar como administrador
 - Error de dependencias: volver a ejecutar INSTALAR.bat
 - Pantalla en blanco o error al iniciar: eliminar la carpeta y reinstalar
+
+---
+## Descarga el ultimo instalador actualizado: 
+
+## ⬇️ Descarga 👉 [Instalador](https://drive.google.com/file/u/1/d/1xViq4Br_EQwJM95hslcZdi1-IuyKQnt5/view?usp=sharing)
+---
+
+---
+## Videos instalacion paso a paso: 
+
+[![Ver video: uPLC Blocks v7](https://img.youtube.com/vi/SgLuKywte3E/maxresdefault.jpg)](https://www.youtube.com/watch?v=SgLuKywte3E)
+[![ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=SgLuKywte3E)
+
+[![Ver video: uPLC Blocks v7](https://img.youtube.com/vi/SyF9M_ifWmI/maxresdefault.jpg)](https://www.youtube.com/watch?v=SyF9M_ifWmI)
+[![ver en YouTube](https://img.shields.io/badge/▶_Ver_demo-YouTube-red)](https://www.youtube.com/watch?v=SyF9M_ifWmI)
 
 ---
 
